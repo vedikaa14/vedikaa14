@@ -1,24 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
-<defs><linearGradient id="lavender" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F8F2FF"/><stop offset="100%" stop-color="#EEDFFF"/></linearGradient></defs>
-<rect x="10" y="10" width="1180" height="540" rx="28" fill="url(#lavender)" stroke="#B57EDC" stroke-width="3"/>
-<rect x="10" y="10" width="12" height="540" rx="6" fill="#6F42C1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="585" viewBox="0 0 1200 585">
+<defs><linearGradient id="lavender" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F8F2FF" /><stop offset="100%" stop-color="#EEDFFF" /></linearGradient></defs>
+<rect x="10" y="10" width="1180" height="565" rx="28" fill="url(#lavender)" stroke="#B57EDC" stroke-width="3" />
+<rect x="10" y="10" width="12" height="565" rx="6" fill="#6F42C1" />
 <text x="55" y="76" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#5B2A86">About Me</text>
-<line x1="55" y1="103" x2="1145" y2="103" stroke="#C9A5EA" stroke-width="2"/>
+<line x1="55" y1="103" x2="1145" y2="103" stroke="#C9A5EA" stroke-width="2" />
 <text x="55" y="150" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#74439A">Final-year Information Technology Student</text>
-<text x="55" y="205" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">I'm a final-year Information Technology undergraduate (2023-2027) interested in</text>
-<text x="55" y="239" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">scalable data platforms, cloud applications, and real-time data processing systems.</text>
-<text x="55" y="273" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">My project experience spans real-time streaming, batch ETL pipelines, multi-cloud</text>
-<text x="55" y="307" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">solutions, analytics, and Generative AI.</text>
-<circle cx="65" cy="352" r="5" fill="#8E56B5"/>
-<text x="88" y="359" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">B.E. in Information Technology - RMD Sinhgad School of Engineering</text>
-<circle cx="65" cy="394" r="5" fill="#8E56B5"/>
-<text x="88" y="401" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Exploring AWS, Google Cloud, and Microsoft Azure</text>
-<circle cx="65" cy="436" r="5" fill="#8E56B5"/>
-<text x="88" y="443" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Interested in distributed processing, streaming, and ETL/ELT workflows</text>
-<circle cx="65" cy="478" r="5" fill="#8E56B5"/>
-<text x="88" y="485" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Working with Python and SQL</text>
-<circle cx="65" cy="520" r="5" fill="#8E56B5"/>
-<text x="88" y="527" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Exploring RAG systems and Amazon Bedrock</text>
-<circle cx="65" cy="562" r="5" fill="#8E56B5"/>
-<text x="88" y="569" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Learning by building practical projects</text>
+<text x="55" y="205" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">I'm a final-year Information Technology undergraduate (2023-2027) interested in scalable data platforms, cloud applications,</text>
+<text x="55" y="239" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">and real-time data processing systems.</text>
+<text x="55" y="273" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">My project experience spans real-time streaming, batch ETL pipelines, multi-cloud solutions, analytics, and Generative AI.</text>
+<circle cx="65" cy="318" r="5" fill="#8E56B5" />
+<text x="88" y="325" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">B.E. in Information Technology - RMD Sinhgad School of Engineering</text>
+<circle cx="65" cy="360" r="5" fill="#8E56B5" />
+<text x="88" y="367" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Exploring AWS, Google Cloud, and Microsoft Azure</text>
+<circle cx="65" cy="402" r="5" fill="#8E56B5" />
+<text x="88" y="409" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Interested in distributed processing, streaming, and ETL/ELT workflows</text>
+<circle cx="65" cy="444" r="5" fill="#8E56B5" />
+<text x="88" y="451" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Working with Python and SQL</text>
+<circle cx="65" cy="486" r="5" fill="#8E56B5" />
+<text x="88" y="493" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Exploring RAG systems and Amazon Bedrock</text>
+<circle cx="65" cy="528" r="5" fill="#8E56B5" />
+<text x="88" y="535" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Learning by building practical projects</text>
 </svg>
