@@ -70,7 +70,12 @@ My project experience spans **real-time streaming, batch ETL pipelines, multi-cl
 
 <div align="center">
 
-<img src="assets/skills-radar.svg" width="78%" alt="Cloud Data Engineering skills radar chart" />
+<img
+  src="assets/skills-radar.svg"
+  width="100%"
+  alt="Dynamic Technology Skills Radar"
+/>
+
 
 </div>
 
