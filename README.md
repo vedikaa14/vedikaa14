@@ -20,26 +20,26 @@
 ---
 
 ## About Me
-<table>
-<tr>
-<td bgcolor="#F3E8FF" style="border: 2px solid #C084FC; border-radius: 12px; padding: 20px;">
 
-<h2> About Me</h2>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=F3E8FF&height=55&section=header&text=💜%20About%20Me&fontSize=23&fontColor=6F42C1" width="100%" />
+</div>
 
 I'm a final-year Information Technology undergraduate (2023–2027) interested in designing and building scalable data platforms, cloud-based applications, and real-time data processing systems.
 
 My project experience spans **real-time streaming, batch ETL pipelines, multi-cloud solutions, analytics, and Generative AI**.
 
--  B.E. Information Technology — RMD Sinhgad School of Engineering
--  Exploring AWS, Google Cloud, and Microsoft Azure
--  Interested in distributed processing, streaming, and ETL/ELT workflows
--  Working with Python and SQL
--  Exploring RAG systems and Amazon Bedrock
--  Learning by building practical projects
+- 🎓 B.E. Information Technology — RMD Sinhgad School of Engineering
+- ☁️ Exploring AWS, Google Cloud, and Microsoft Azure
+- ⚡ Interested in distributed processing, streaming, and ETL/ELT workflows
+- 🐍 Working with Python and SQL
+- 🤖 Exploring RAG systems and Amazon Bedrock
+- 🚀 Learning by building practical projects
 
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=F3E8FF&height=5" width="100%" />
+</div>
+
 
 ## Tech Stack
 
