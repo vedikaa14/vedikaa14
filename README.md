@@ -120,29 +120,6 @@ A multi-cloud knowledge retrieval application for exploring and comparing cloud 
 
 ---
 
-## 📈 GitHub & Repository Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vedikaa14&show_icons=true&hide_border=true&bg_color=00000000&title_color=B57EDC&icon_color=9B59B6&text_color=9B59B6&ring_color=B57EDC" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikaa14&layout=compact&hide_border=true&bg_color=00000000&title_color=B57EDC&text_color=9B59B6" alt="Most used programming languages" />
-
-<img src="https://streak-stats.demolab.com?user=vedikaa14&hide_border=true&background=00000000&ring=B57EDC&fire=9B59B6&currStreakLabel=B57EDC&sideLabels=9B59B6&currStreakNum=B57EDC&sideNums=9B59B6&dates=9B59B6" width="72%" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vedikaa14/vedikaa14/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
-
-</div>
-
----
-
 ## 🌱 Currently Learning
 
 <div align="center">
