@@ -69,14 +69,11 @@ My project experience spans **real-time streaming, batch ETL pipelines, multi-cl
 ## Skills Snapshot
 
 <div align="center">
-
-<img
-  src="assets/skills-radar.svg"
-  width="100%"
-  alt="Dynamic Technology Skills Radar"
-/>
-
-
+  <img
+    src="assets/skills-radar.svg"
+    width="65%"
+    alt="Technology Footprint Radar Chart"
+  />
 </div>
 
 <sub>Illustrative focus areas based on the technologies and project experience listed in my profile; this is not a proficiency assessment.</sub>
