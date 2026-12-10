@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="assets/profile.png" width="155" height="155" alt="Vedika Pailwan profile photo" />
+<img src="assets/profile.png" width="260" alt="Vedika Pailwan" />
 
 ### Final-year Information Technology Student
 **Aspiring Cloud Data Engineer · Python Developer · Big Data Enthusiast**
