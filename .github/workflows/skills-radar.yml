@@ -1,0 +1,49 @@
+name: Update Skills Radar
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "skills.json"
+      - "scripts/generate_skills_radar.py"
+      - ".github/workflows/skills-radar.yml"
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install chart dependencies
+        run: pip install matplotlib numpy
+
+      - name: Generate skills radar
+        env:
+          GITHUB_USERNAME: vedikaa14
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_skills_radar.py
+
+      - name: Commit updated chart
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/skills-radar.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update dynamic skills radar"
+            git push
+          else
+            echo "Skills radar is already up to date."
+          fi

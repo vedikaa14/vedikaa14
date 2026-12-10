@@ -1,0 +1,13 @@
+{
+  "_comment": "Add non-programming-language technologies here. Values are your own self-assessed familiarity from 0 to 100. Programming languages are detected automatically from your public GitHub repositories.",
+  "AWS": 75,
+  "GCP": 65,
+  "Azure": 55,
+  "Apache Spark": 45,
+  "Apache Kafka": 35,
+  "Docker": 60,
+  "Kubernetes": 30,
+  "Terraform": 30,
+  "SQL": 75,
+  "FastAPI": 65
+}
