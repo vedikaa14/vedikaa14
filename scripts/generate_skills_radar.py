@@ -84,7 +84,7 @@ def main():
 
     for skill, rating in manual.items():
         if skill not in language_totals:
-            combined[f"{skill} (self-rating)"] = rating
+            combined[skill] = rating
 
     if not combined:
         raise RuntimeError("No repository languages or manual skills found.")
@@ -100,7 +100,7 @@ def main():
     angles_closed = angles + angles[:1]
 
     plt.rcParams["font.family"] = "DejaVu Sans"
-    fig = plt.figure(figsize=(9, 7), facecolor="#ffffff")
+    fig = plt.figure(figsize=(6.4, 5), facecolor="#ffffff")
     ax = fig.add_subplot(111, polar=True)
     ax.set_facecolor("#fbf8ff")
     ax.plot(angles_closed, values_closed, color="#6F42C1", linewidth=2.5)
