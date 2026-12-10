@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510">
+<defs><linearGradient id="lavender" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F8F2FF"/><stop offset="100%" stop-color="#EEDFFF"/></linearGradient></defs>
+<rect x="10" y="10" width="1180" height="490" rx="28" fill="url(#lavender)" stroke="#B57EDC" stroke-width="3"/>
+<rect x="10" y="10" width="12" height="490" rx="6" fill="#6F42C1"/>
+<text x="55" y="76" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#5B2A86">1. Real-Time Stock Market Analytics Platform</text>
+<line x1="55" y1="103" x2="1145" y2="103" stroke="#C9A5EA" stroke-width="2"/>
+<text x="55" y="150" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#74439A">AWS | Kinesis | Lambda | S3 | DynamoDB | Glue | Athena | Bedrock | FastAPI | React | Docker</text>
+<text x="55" y="205" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#3F3150">A cloud-based platform that processes live market events and produces data-driven stock insights.</text>
+<circle cx="65" cy="250" r="5" fill="#8E56B5"/>
+<text x="88" y="257" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Built a real-time streaming pipeline for four stocks using Amazon Kinesis and AWS Lambda.</text>
+<circle cx="65" cy="292" r="5" fill="#8E56B5"/>
+<text x="88" y="299" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Stored raw events in Amazon S3 and latest stock states in DynamoDB.</text>
+<circle cx="65" cy="334" r="5" fill="#8E56B5"/>
+<text x="88" y="341" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Used AWS Glue and Athena for historical analysis.</text>
+<circle cx="65" cy="376" r="5" fill="#8E56B5"/>
+<text x="88" y="383" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Calculated SMA-5, SMA-20, volatility, and volume-change metrics for dashboards.</text>
+<circle cx="65" cy="418" r="5" fill="#8E56B5"/>
+<text x="88" y="425" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Integrated Amazon Bedrock to generate stock-specific insights from computed metrics.</text>
+<circle cx="65" cy="460" r="5" fill="#8E56B5"/>
+<text x="88" y="467" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3F3150">Deployed FastAPI on ECS Fargate and React using S3 and CloudFront.</text>
+</svg>
