@@ -19,22 +19,22 @@
 
 ---
 
-## 💜 About Me
+## About Me
 
 I'm a final-year Information Technology undergraduate (2023–2027) interested in designing and building scalable data platforms, cloud-based applications, and real-time data processing systems.
 
 My project experience spans **real-time streaming, batch ETL pipelines, multi-cloud solutions, analytics, and Generative AI**. I enjoy learning how data moves through modern cloud architectures and turning technical concepts into practical applications.
 
-- 🎓 B.E. in Information Technology — RMD Sinhgad School of Engineering
-- ☁️ Exploring cloud data engineering across AWS, Google Cloud, and Microsoft Azure
-- ⚡ Interested in distributed processing, streaming, and ETL/ELT workflows
-- 🐍 Working with Python and SQL
-- 🤖 Exploring RAG systems and Amazon Bedrock
-- 🚀 Learning by building practical projects
+-  B.E. in Information Technology — RMD Sinhgad School of Engineering
+-  Exploring cloud data engineering across AWS, Google Cloud, and Microsoft Azure
+-  Interested in distributed processing, streaming, and ETL/ELT workflows
+-  Working with Python and SQL
+-  Exploring RAG systems and Amazon Bedrock
+-  Learning by building practical projects
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -66,7 +66,7 @@ My project experience spans **real-time streaming, batch ETL pipelines, multi-cl
 
 ---
 
-## 📊 Skills Snapshot
+## Skills Snapshot
 
 <div align="center">
 
@@ -78,9 +78,9 @@ My project experience spans **real-time streaming, batch ETL pipelines, multi-cl
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 📈 1. Real-Time Stock Market Analytics Platform
+### 1. Real-Time Stock Market Analytics Platform
 
 **AWS · Kinesis · Lambda · S3 · DynamoDB · Glue · Athena · Bedrock · FastAPI · React · Docker**
 
@@ -93,7 +93,7 @@ A cloud-based platform that processes live market events and produces data-drive
 - Integrated Amazon Bedrock to generate stock-specific insights grounded in computed metrics.
 - Deployed a containerized FastAPI backend on ECS Fargate and a React frontend using S3 and CloudFront.
 
-### ☁️ 2. Multi Cloud Navigator — Multi-Cloud RAG Assistant
+###  2. Multi Cloud Navigator — Multi-Cloud RAG Assistant
 
 **Python · FastAPI · FAISS · Gemini API · RAG · Docker · AWS · Azure · GCP**
 
@@ -107,7 +107,7 @@ A multi-cloud knowledge retrieval application for exploring and comparing cloud 
 
 ---
 
-## 🗂️ Selected Public Repositories
+##  Selected Public Repositories
 
 | Repository | Focus |
 |---|---|
@@ -120,7 +120,7 @@ A multi-cloud knowledge retrieval application for exploring and comparing cloud 
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 <div align="center">
 
@@ -135,7 +135,7 @@ A multi-cloud knowledge retrieval application for exploring and comparing cloud 
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
@@ -145,10 +145,10 @@ I'm always happy to connect with developers, collaborate on interesting projects
 <a href="https://github.com/vedikaa14"><img src="https://img.shields.io/badge/GitHub-9B59B6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-C084FC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
-📧 [vedikapailwan44@gmail.com](mailto:vedikapailwan44@gmail.com)
+ [vedikapailwan44@gmail.com](mailto:vedikapailwan44@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6F42C1,50:9B59B6,100:C084FC&height=110&section=footer" width="100%" alt="Purple footer" />
 
-**Build. Learn. Explore. Engineer. 💜**
+**Build. Learn. Explore. Engineer. **
 
 </div>
