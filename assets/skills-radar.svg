@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+<title id="title">Cloud Data Engineering skills focus areas</title><desc id="desc">A decorative radar chart showing focus areas: Cloud platforms, Python and SQL, Data pipelines, Streaming, Analytics, and GenAI.</desc>
+<rect width="760" height="520" rx="22" fill="#FBF8FF"/>
+<g font-family="Arial,sans-serif" fill="#6F42C1"><text x="380" y="42" text-anchor="middle" font-size="23" font-weight="700">Cloud &amp; Data Engineering Focus</text><text x="380" y="68" text-anchor="middle" font-size="12" fill="#8C70A8">Areas represented in my projects and learning journey</text></g>
+<g transform="translate(380 285)" stroke="#D9C8EB" stroke-width="1.5" fill="none">
+<polygon points="0,-190 165,-95 165,95 0,190 -165,95 -165,-95"/><polygon points="0,-152 132,-76 132,76 0,152 -132,76 -132,-76"/><polygon points="0,-114 99,-57 99,57 0,114 -99,57 -99,-57"/><polygon points="0,-76 66,-38 66,38 0,76 -66,38 -66,-38"/><polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19"/>
+<path d="M0 0V-190 M0 0L165 -95 M0 0L165 95 M0 0V190 M0 0L-165 95 M0 0L-165 -95"/>
+</g>
+<polygon points="380,115 516,207 512,361 380,431 242,365 248,209" fill="#B57EDC" fill-opacity=".28" stroke="#8E55C7" stroke-width="3"/>
+<g fill="#8E55C7" stroke="#fff" stroke-width="2"><circle cx="380" cy="115" r="6"/><circle cx="516" cy="207" r="6"/><circle cx="512" cy="361" r="6"/><circle cx="380" cy="431" r="6"/><circle cx="242" cy="365" r="6"/><circle cx="248" cy="209" r="6"/></g>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#573080"><text x="380" y="91" text-anchor="middle">Cloud Platforms</text><text x="565" y="198">Python &amp; SQL</text><text x="552" y="382">Data Pipelines</text><text x="380" y="466" text-anchor="middle">Streaming</text><text x="190" y="382" text-anchor="end">Analytics</text><text x="190" y="198" text-anchor="end">GenAI / RAG</text></g>
+<text x="380" y="505" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#9B7CB8">Illustrative focus areas — not a measured proficiency score</text>
+</svg>
