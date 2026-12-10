@@ -22,22 +22,7 @@
 ## About Me
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F3E8FF&height=55&section=header&text=💜%20About%20Me&fontSize=23&fontColor=6F42C1" width="100%" />
-</div>
-
-I'm a final-year Information Technology undergraduate (2023–2027) interested in designing and building scalable data platforms, cloud-based applications, and real-time data processing systems.
-
-My project experience spans **real-time streaming, batch ETL pipelines, multi-cloud solutions, analytics, and Generative AI**.
-
-- 🎓 B.E. Information Technology — RMD Sinhgad School of Engineering
-- ☁️ Exploring AWS, Google Cloud, and Microsoft Azure
-- ⚡ Interested in distributed processing, streaming, and ETL/ELT workflows
-- 🐍 Working with Python and SQL
-- 🤖 Exploring RAG systems and Amazon Bedrock
-- 🚀 Learning by building practical projects
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F3E8FF&height=5" width="100%" />
+  <img src="assets/about-me.svg" width="100%" alt="About Me" />
 </div>
 
 
@@ -86,50 +71,11 @@ My project experience spans **real-time streaming, batch ETL pipelines, multi-cl
 ---
 
 ##  Featured Projects
-<h2> Featured Projects</h2>
-
-<table>
-<tr>
-<td bgcolor="#F3E8FF" style="border: 2px solid #C084FC; border-radius: 12px; padding: 20px;">
-
-<h3> 1. Real-Time Stock Market Analytics Platform</h3>
-
-<b>AWS · Kinesis · Lambda · S3 · DynamoDB · Glue · Athena · Bedrock · FastAPI · React · Docker</b>
-
-A cloud-based platform that processes live market events and produces data-driven stock insights.
-
-- Built a real-time streaming pipeline for four stocks using Amazon Kinesis and AWS Lambda.
-- Stored raw events in Amazon S3 and maintained latest stock states in DynamoDB.
-- Used AWS Glue and Athena for historical analysis.
-- Calculated SMA-5, SMA-20, volatility, and volume-change metrics.
-- Integrated Amazon Bedrock for stock-specific insights.
-- Deployed a FastAPI backend on ECS Fargate and React frontend using S3 and CloudFront.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<td bgcolor="#F3E8FF" style="border: 2px solid #C084FC; border-radius: 12px; padding: 20px;">
-
-<h3> 2. Multi Cloud Navigator — Multi-Cloud RAG Assistant</h3>
-
-<b>Python · FastAPI · FAISS · Gemini API · RAG · Docker · AWS · Azure · GCP</b>
-
-A multi-cloud knowledge retrieval application for exploring and comparing cloud services across AWS, Azure, and GCP.
-
-- Built a RAG pipeline to ingest and process cloud-service documentation.
-- Implemented document chunking, embeddings, and semantic retrieval using FAISS.
-- Integrated Gemini for context-aware answers and cloud-service comparisons.
-- Exposed FastAPI REST endpoints with Swagger documentation.
-- Containerized the application using Docker and deployed it on Render.
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="assets/project-stock-market.svg" width="100%" alt="Real-Time Stock Market Analytics Platform" />
+  <br/><br/>
+  <img src="assets/project-multi-cloud.svg" width="100%" alt="Multi Cloud Navigator - Multi-Cloud RAG Assistant" />
+</div>
 
 ##  Selected Public Repositories
 
