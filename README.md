@@ -20,19 +20,26 @@
 ---
 
 ## About Me
+<table>
+<tr>
+<td bgcolor="#F3E8FF" style="border: 2px solid #C084FC; border-radius: 12px; padding: 20px;">
+
+<h2> About Me</h2>
 
 I'm a final-year Information Technology undergraduate (2023–2027) interested in designing and building scalable data platforms, cloud-based applications, and real-time data processing systems.
 
-My project experience spans **real-time streaming, batch ETL pipelines, multi-cloud solutions, analytics, and Generative AI**. I enjoy learning how data moves through modern cloud architectures and turning technical concepts into practical applications.
+My project experience spans **real-time streaming, batch ETL pipelines, multi-cloud solutions, analytics, and Generative AI**.
 
--  B.E. in Information Technology — RMD Sinhgad School of Engineering
--  Exploring cloud data engineering across AWS, Google Cloud, and Microsoft Azure
+-  B.E. Information Technology — RMD Sinhgad School of Engineering
+-  Exploring AWS, Google Cloud, and Microsoft Azure
 -  Interested in distributed processing, streaming, and ETL/ELT workflows
 -  Working with Python and SQL
 -  Exploring RAG systems and Amazon Bedrock
 -  Learning by building practical projects
 
----
+</td>
+</tr>
+</table>
 
 ## Tech Stack
 
@@ -79,33 +86,50 @@ My project experience spans **real-time streaming, batch ETL pipelines, multi-cl
 ---
 
 ##  Featured Projects
+<h2> Featured Projects</h2>
 
-### 1. Real-Time Stock Market Analytics Platform
+<table>
+<tr>
+<td bgcolor="#F3E8FF" style="border: 2px solid #C084FC; border-radius: 12px; padding: 20px;">
 
-**AWS · Kinesis · Lambda · S3 · DynamoDB · Glue · Athena · Bedrock · FastAPI · React · Docker**
+<h3> 1. Real-Time Stock Market Analytics Platform</h3>
+
+<b>AWS · Kinesis · Lambda · S3 · DynamoDB · Glue · Athena · Bedrock · FastAPI · React · Docker</b>
 
 A cloud-based platform that processes live market events and produces data-driven stock insights.
 
 - Built a real-time streaming pipeline for four stocks using Amazon Kinesis and AWS Lambda.
 - Stored raw events in Amazon S3 and maintained latest stock states in DynamoDB.
 - Used AWS Glue and Athena for historical analysis.
-- Calculated SMA-5, SMA-20, volatility, and volume-change metrics for dashboards.
-- Integrated Amazon Bedrock to generate stock-specific insights grounded in computed metrics.
-- Deployed a containerized FastAPI backend on ECS Fargate and a React frontend using S3 and CloudFront.
+- Calculated SMA-5, SMA-20, volatility, and volume-change metrics.
+- Integrated Amazon Bedrock for stock-specific insights.
+- Deployed a FastAPI backend on ECS Fargate and React frontend using S3 and CloudFront.
 
-###  2. Multi Cloud Navigator — Multi-Cloud RAG Assistant
+</td>
+</tr>
+</table>
 
-**Python · FastAPI · FAISS · Gemini API · RAG · Docker · AWS · Azure · GCP**
+<br/>
+
+<table>
+<tr>
+<td bgcolor="#F3E8FF" style="border: 2px solid #C084FC; border-radius: 12px; padding: 20px;">
+
+<h3> 2. Multi Cloud Navigator — Multi-Cloud RAG Assistant</h3>
+
+<b>Python · FastAPI · FAISS · Gemini API · RAG · Docker · AWS · Azure · GCP</b>
 
 A multi-cloud knowledge retrieval application for exploring and comparing cloud services across AWS, Azure, and GCP.
 
 - Built a RAG pipeline to ingest and process cloud-service documentation.
 - Implemented document chunking, embeddings, and semantic retrieval using FAISS.
-- Integrated Gemini to generate context-aware answers and side-by-side cloud-service comparisons.
-- Exposed the application through FastAPI REST endpoints with Swagger documentation.
+- Integrated Gemini for context-aware answers and cloud-service comparisons.
+- Exposed FastAPI REST endpoints with Swagger documentation.
 - Containerized the application using Docker and deployed it on Render.
 
----
+</td>
+</tr>
+</table>
 
 ##  Selected Public Repositories
 
