@@ -76,8 +76,6 @@ My project experience spans **real-time streaming, batch ETL pipelines, multi-cl
   />
 </div>
 
-<sub>Illustrative focus areas based on the technologies and project experience listed in my profile; this is not a proficiency assessment.</sub>
-
 ---
 
 ##  Featured Projects
